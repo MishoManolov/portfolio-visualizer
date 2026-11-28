@@ -62,3 +62,5 @@ All numeric inputs use `type="text" inputMode="decimal"`. A `normalizeDecimal` h
 
 ### Styling
 All design tokens (colours, radii, shadows, spacing) are CSS custom properties defined in `src/styles/global.css`. Component styles are co-located as `ComponentName.css` files imported directly into the component.
+
+@AGENTS.md
